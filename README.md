@@ -29,15 +29,15 @@ DB · 데이터 처리 및 분석, 프론트엔드 · 백엔드 관련 업무
 | 프로젝트명 | 주요 내용 및 DB/데이터 처리 역할 | 기술 스택 | 링크 |
 | :--- | :--- | :--- | :---: |
 | **PPT 제작 팁 정보 웹사이트** | 백엔드 없이 HTML/CSS 기반 정적 웹페이지 구현 (슬라이드쇼, 서브페이지, 반응형 UI) | HTML, CSS | [GitHub](https://github.com/TesterHJ/first-webpage) |
-| **대학 사이트 링크 허브** | MongoDB와 Vercel API 연동으로 사이트 요청·승인·관리자 CRUD 기능 구현 | JS, Node.js, MongoDB, Vercel | [GitHub](https://github.com/TesterHJ/link_hub-website) |
-| **게시판/메모 웹 (namumemo)** | 인증 기반 글 작성, 조회수·좋아요 집계, 댓글 및 사용자 데이터 관리 | JS, Node.js, MongoDB, Vercel | [GitHub](https://github.com/TesterHJ/Bulletin_Board-website) |
+| **사이트 링크 허브 사이트** | MongoDB와 Vercel API 연동으로 사이트 요청·승인·관리자 CRUD 기능 구현 | JS, Node.js, MongoDB, Vercel | [GitHub](https://github.com/TesterHJ/link_hub-website) |
+| **게시판/메모 웹 사이트** | 인증 기반 글 작성, 조회수·좋아요 집계, 댓글 및 사용자 데이터 관리 | JS, Node.js, MongoDB, Vercel | [GitHub](https://github.com/TesterHJ/Bulletin_Board-website) |
 
 ### 👥 팀 프로젝트
 
 | 프로젝트명 | 주요 내용 및 담당 역할 | 기술 스택 | 링크 |
 | :--- | :--- | :--- | :---: |
 | **모바일 게시판 앱** | Firestore 기반 게시글·댓글 작성 및 관리, 신고 글 관리(신고 횟수 정렬·삭제) 및 전체 글 다중 삭제·검색 필터링, 사용자 관리 등 관리자 기능 구현 | Flutter, Firebase (Firestore, Auth) | [GitHub](https://github.com/TesterHJ/Bulletin_Board-app-team_project-) |
-| **카풀 앱** | 팟 개설 및 상세 화면, 예상 요금 내용 구현| Flutter, Supabase 등 | [GitHub](https://github.com/TesterHJ/GachiTa_app) |
+| **택시 동 앱** | 팟 개설 및 상세 화면, 예상 요금 내용 구현| Flutter, Supabase 등 | [GitHub](https://github.com/TesterHJ/GachiTa_app) |
 
 ### 프로젝트를 통한 역량 개발 및 발전
 처음은 그저 기초적으로 백엔드가 구현되지 않은 프론트엔드로만 구성된 웹페이지에서 시작하였습니다.
