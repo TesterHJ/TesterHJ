@@ -39,7 +39,7 @@ DB · 데이터 처리 및 분석, 프론트엔드 · 백엔드 관련 업무
 | **모바일 게시판 앱** | Firestore 기반 게시글·댓글 작성 및 관리, 신고 글 관리(신고 횟수 정렬·삭제) 및 전체 글 다중 삭제·검색 필터링, 사용자 관리 등 관리자 기능 구현 | Flutter, Firebase (Firestore, Auth) | [GitHub](https://github.com/TesterHJ/Bulletin_Board-app-team_project-) |
 | **택시 동 앱** | 팟 개설 및 상세 화면, 예상 요금 내용 구현| Flutter, Supabase 등 | [GitHub](https://github.com/TesterHJ/GachiTa_app) |
 
-### 프로젝트를 통한 역량 개발 및 발전
+## 프로젝트를 통한 역량 개발 및 발전
 처음은 그저 기초적으로 백엔드가 구현되지 않은 프론트엔드로만 구성된 웹페이지에서 시작하였습니다.
 이후 웹페이지에 DB를 연결하여 사용자에게 간단한 데이터를 넘겨받아 그것을 저장하고 처리해 결과를 보여주는 웹페이지로 발전시켰습니다.
 
